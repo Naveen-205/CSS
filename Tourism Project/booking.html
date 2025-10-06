@@ -1,0 +1,122 @@
+<html>
+
+<head>
+    <title>Form</title>
+</head>
+
+<body>
+
+    <center>
+        <h1>🛕 Rameshwaram Temple & Tourist Guide</h1>
+    </center>
+    <hr>
+
+    <h2>Read the Instractions and Fill the Form</h2>
+    <h2>1. Temple Entry Guidelines</h2>
+    <ul>
+        <li>Start with a dip at Agnitheertham, then visit the 22 sacred theerthams.</li>
+        <li>Traditional attire required: dhoti for men, saree/salwar for women.</li>
+    </ul>
+
+    <h2>2. How to Reach</h2>
+    <ul>
+        <li>Nearest airport: Madurai (3 hours by road).</li>
+        <li>Train and bus options available from major cities.</li>
+    </ul>
+
+    <h2>3. Accommodation Tips</h2>
+    <ul>
+        <li>Stay near the temple for convenience.</li>
+        <li>Book early during festivals or peak seasons.</li>
+    </ul>
+
+    <h2>4. Top Tourist Attractions</h2>
+    <ul>
+        <li>Dhanushkodi Beach</li>
+        <li>Adam’s Bridge (Rama Setu)</li>
+        <li>Dr. A.P.J. Abdul Kalam Memorial</li>
+    </ul>
+
+    <h2>5. Local Experiences</h2>
+    <ul>
+        <li>Villoondi Tirtham and Gandhamadhana Parvatham</li>
+        <li>Local silk shopping</li>
+    </ul>
+    <hr>
+
+    <center>
+        <h2>Visitor Form</h2>
+
+        <form  action="index.html" method="get">
+
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter Capitaize" required>
+            <br> <br>
+
+            <label>Enter the Gender: </label>
+            <input type="radio" name="gender" required>Male
+            <input type="radio" name="gender" required>Female
+            <br> <br>
+
+            <label>Enter the Mobile: </label>
+            <input type="tel" placeholder="Must 10 digit" maxlength="10" minlength="10" required>
+            <br> <br>
+
+            <label>Enter the Email: </label>
+            <input type="email" placeholder="example@gmail.com" required>
+            <br> <br>
+
+            <label>Enter the DoB: </label>
+            <input type="date">
+            <br> <br>
+
+            <label>Enter the Address: </label>
+            <textarea required></textarea>
+            <br> <br>
+
+            <label>Travel Date:</label>
+            <input type="date" required>
+            <br> <br>
+
+            <label>Accommodation Preference:</label>
+            <select required>
+                <option value="" selected disabled>Choose One</option>
+                <option value="near-temple">Near Temple</option>
+                <option value="budget">Budget Hotel</option>
+                <option value="premium">Premium Stay</option>
+                <option value="hotel">Star Hotel</option>
+                <option value="guesthouse">Guest House</option>
+            </select> <br> <br>
+
+            <label>Travel Places:</label>
+            <input type="checkbox" name="places">Temple
+            <input type="checkbox" name="places">Agni theertham
+            <input type="checkbox" name="places">Rama-Setu <br> <br>
+            <input type="checkbox" name="places">Dhanuskodi
+            <input type="checkbox" name="places">Pamban Bridge
+            <input type="checkbox" name="places">Dr. A.P.J Memorial <br> <br> <br>
+
+            <label>Temple Visit Schedule:</label>
+            <input type="datetime-local">
+            <br> <br>
+
+            <label>Travel Budget Range:</label>
+            <input type="range">
+            <br> <br>
+
+            <label>Upload original ID's:</label>
+            <input type="file" accept=".pdf, .jpg, .png" required>
+            <br> <br>
+
+            <label>Special Requests:</label>
+            <textarea id="requests" name="requests" rows="3" placeholder="share your requests">Share Your Requests</textarea>
+            <br> <br>
+
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit">
+
+        </form>
+    </center>
+</body>
+
+</html>

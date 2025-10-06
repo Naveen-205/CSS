@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.navbar {
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.nav2 {
+    font-size: medium;
+}
+
+.nav2 a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav3 img {
+    width: 160px;
+}
+
+.nav4 {
+    background-color: rgb(245, 245, 245);
+    padding: 10px;
+    border: none;
+    border-radius: 30px;
+    width: 30%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: small;
+}
+
+.nav4 i {
+    padding: 5px;
+}
+
+.nav4 input {
+    background-color: transparent;
+    border: none;
+    font-size: 15px;
+    width: 100%;
+}
+
+.nav4 input:focus {
+    outline: none;
+}
+
+.nav5 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: small;
+}
+
+.nav6 a {
+    font-size: small;
+    text-decoration: none;
+    color: black;
+}
+
+.nav6 i {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.nav7 a {
+    font-size: small;
+    text-decoration: none;
+    color: black;
+}
+
+.nav7 i {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.nav8 a {
+    font-size: small;
+    text-decoration: none;
+    color: black;
+}
+
+.nav8 i {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.nav9 a {
+    font-size: small;
+    text-decoration: none;
+    color: black;
+}
+
+.nav9 i {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.nav10 a {
+    font-size: small;
+    text-decoration: none;
+    color: black;
+}
+
+.nav10 i {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.banner img {
+    width: 1350px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    padding: 40px;
+}
+
+.child-cards {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    font-size: medium;
+    gap: 10px;
+}
+
+.parentbox {
+    display: flex;
+    justify-content: center;
+}
+
+.bigbox {
+    background-color: rgb(13, 90, 206);
+    border: 8px solid gold;
+    border-radius: 30px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1300px;
+    height: 300px;
+    color: white;
+}
+
+.small {
+    font-size: 20px;
+}
+
+.box {
+    border: 2px dotted white;
+    padding: 20px;
+    width: 300px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 20px;
+}
+
+.box img {
+    background: none;
+    width: 100px;
+    height: 100px;
+}
+
+.button{
+    display: flex;
+    flex-direction: row-reverse;
+}
